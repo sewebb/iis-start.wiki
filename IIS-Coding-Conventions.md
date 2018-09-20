@@ -39,5 +39,5 @@ In general, we try to keep the amount of HTML to a bare minimum and not to put H
 ### URL´s
 
  - Only lowercase letters in folder structures and filenames, never use example.com/MY_FOLDER/index.php or example.com/camelCase.php.
- - Only use [a-z], [0-9] and [-_.] in folder structures and filenames, never use example.com/webbstjärnan/kurs, 0-9-åringar.html. But of course IDN domains such as webbstjärnan.se is fine.
+ - Only use [a-z], [0-9] and [-_.] in folder structures and filenames, never use example.com/webbstjärnan/kurs, 0-9-åringar.html. But of course IDN domains such as webbstjärnan.se are fine.
  - Use rather [-] than [_] in URL´s, folder structures and filenames.
