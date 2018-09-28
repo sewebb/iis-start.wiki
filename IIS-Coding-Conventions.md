@@ -1,12 +1,12 @@
-### WordPress/PHP
+## WordPress/PHP
 
 Here we always stick to [WordPress' own recommendations](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/ ).
 
-#### Securing input and output data
+### Securing input and output data
 
 “Filter on input, escape on output” is the motto which we should always follow. [The WordPress documentation](https://developer.wordpress.org/themes/theme-security/data-sanitization-escaping/) is clear about this.
 
-##### Input filtering
+#### Input filtering
 
 We try to collect all input data at the top of the file or function that is using the data, there they should be sanitized and placed in new variables. We never run any functionality on, for instance, $_GET variables unless it's a function used for sanitizing the data. This: my_custom_function( $_GET['name'] ) is not allowed – the data need to be sanitized and placed in a variable before we do anything else with it.
 
@@ -21,7 +21,7 @@ We try to collect all input data at the top of the file or function that is usin
     // https://codex.wordpress.org/Function_Reference/absint
     $san_id      = absint( $int ); // Sanera negativa integer-värden
 
-##### Escaping output data
+#### Escaping output data
 
 “Escape on output” means that the last thing we do before outputting data or writing it to the database is "escaping" it. It doesn't matter if the data is already filtered input data – it should always be escaped.
 
@@ -31,17 +31,17 @@ We try to collect all input data at the top of the file or function that is usin
 
 Note: built in WordPress functions such as the_title() doesn't need escaping, that is handled by WordPress.
 
-### Javascript
+## Javascript
 
 We use [Airbnb´s Javascript styleguide](https://github.com/airbnb/javascript).
 
-### CSS
+## CSS
 
 - SCSS
 - Atomic
 - BEM
 
-### HTML
+## HTML
 
 In general, we try to keep the amount of HTML to a bare minimum and not to put HTML in other files than HTML- or PHP-files. We keep track of the current HTML5 standards and try to stick to them.
 
@@ -59,19 +59,19 @@ In general, we try to keep the amount of HTML to a bare minimum and not to put H
     - title, alt
     - role, aria-*
 
-#### Other good reads  
+### Other good reads  
   - https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/
   - http://codeguide.co/#html
 
-## Other conventions
+# Other conventions
 
-### URL´s
+## URL´s
 
  - Only lowercase letters in folder structures and filenames, never use example.com/MY_FOLDER/index.php or example.com/camelCase.php.
  - Only use [a-z], [0-9] and [-_.] in folder structures and filenames, never use example.com/webbstjärnan/kurs, 0-9-åringar.html. But of course IDN domains such as webbstjärnan.se are fine.
  - Use rather [-] than [_] in URL´s, folder structures and filenames.
 
-### Git commit messages
+## Git commit messages
 
  - Describe your changes in imperative mood, e.g. "make xyzzy do frotz" instead of "[This patch] makes xyzzy do frotz" or "[I] changed xyzzy to do frotz", as if you are giving orders to the codebase to change its behavior.
  - Try to commit only "one change" to keep the commits small. If you have to use the word "and" in your commit message you probably did too many changes in one commit.
