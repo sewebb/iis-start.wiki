@@ -10,7 +10,7 @@ Here we always stick to [WordPress' own recommendations](https://make.wordpress.
 
 We try to collect all input data at the top of the file or function that is using the data, there they should be sanitized and placed in new variables. We never run any functionality on, for instance, $_GET variables unless it's a function used for sanitizing the data. This: my_custom_function( $_GET['name'] ) is not allowed – the data need to be sanitized and placed in a variable before we do anything else with it.
 
-`// https://developer.wordpress.org/reference/functions/sanitize_text_field/
+```// https://developer.wordpress.org/reference/functions/sanitize_text_field/
 $san_title   = sanitize_text_field( $_POST['title'] );
 $san_website = sanitize_text_field( $_POST['website'] );
 $san_email   = sanitize_email( $_POST['email'] );
@@ -19,7 +19,7 @@ $san_email   = sanitize_email( $_POST['email'] );
 $san_id      = intval( $int );
  
 // https://codex.wordpress.org/Function_Reference/absint
-$san_id      = absint( $int ); // Sanera negativa integer-värden`
+$san_id      = absint( $int ); // Sanera negativa integer-värden```
 
 ### Javascript
 
