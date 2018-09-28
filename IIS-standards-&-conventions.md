@@ -1,3 +1,5 @@
+# Coding conventions
+
 ## WordPress/PHP
 
 Here we always stick to [WordPress' own recommendations](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/ ).
