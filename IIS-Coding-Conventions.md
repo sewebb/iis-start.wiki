@@ -1,6 +1,14 @@
 ### WordPress/PHP
 
-Here we always stick to [WordPress' own recommendations](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/ ). 
+Here we always stick to [WordPress' own recommendations](https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/ ).
+
+#### Securing input and output data
+
+“Filter on input, escape on output” is the motto which we should always follow. [The WordPress documentation](https://developer.wordpress.org/themes/theme-security/data-sanitization-escaping/) is clear about this.
+
+##### Input filtering
+
+We try to collect all input data at the top of the file or function that is using the data, there they are sanitized and placed in new variables. We never run any functionality on, for instance, $_GET variables unless it's a function used for sanitizing the data. This: my_custom_function( $_GET['name'] ) is not allowed – the data need to be sanitized and placed in a variable before we do anything else with it.
 
 ### Javascript
 
@@ -41,3 +49,9 @@ In general, we try to keep the amount of HTML to a bare minimum and not to put H
  - Only lowercase letters in folder structures and filenames, never use example.com/MY_FOLDER/index.php or example.com/camelCase.php.
  - Only use [a-z], [0-9] and [-_.] in folder structures and filenames, never use example.com/webbstjärnan/kurs, 0-9-åringar.html. But of course IDN domains such as webbstjärnan.se are fine.
  - Use rather [-] than [_] in URL´s, folder structures and filenames.
+
+### Git commit messages
+
+ - Describe your changes in imperative mood, e.g. "make xyzzy do frotz" instead of "[This patch] makes xyzzy do frotz" or "[I] changed xyzzy to do frotz", as if you are giving orders to the codebase to change its behavior.
+ - Try to commit only "one change" to keep the commits small. If you have to use the word "and" in your commit message you probably did too many changes in one commit.
+ - Treat your commits as separate entities. So if you would delete an old commit, the surrounding commits' messages would still make sense.
