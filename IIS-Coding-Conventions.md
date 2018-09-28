@@ -21,6 +21,7 @@ $san_id      = intval( $int );
 // https://codex.wordpress.org/Function_Reference/absint
 $san_id      = absint( $int ); // Sanera negativa integer-värden```
 
+
 ### Javascript
 
 We use [Airbnb´s Javascript styleguide](https://github.com/airbnb/javascript).
