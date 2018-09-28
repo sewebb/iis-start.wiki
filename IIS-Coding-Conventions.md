@@ -21,6 +21,16 @@ We try to collect all input data at the top of the file or function that is usin
     // https://codex.wordpress.org/Function_Reference/absint
     $san_id      = absint( $int ); // Sanera negativa integer-värden
 
+##### Escaping output data
+
+“Escape on output” means that the last thing we do before outputting data or writing it to the database is "escaping" it. It doesn't matter if the data is already filtered input data – it should always be escaped.
+
+    // Examples of WordPress built in escape functions
+    echo esc_html( $title );
+    echo esc_url( $website );
+
+Note: built in WordPress functions such as the_title() doesn't need escaping, that is handled by WordPress.
+
 ### Javascript
 
 We use [Airbnb´s Javascript styleguide](https://github.com/airbnb/javascript).
