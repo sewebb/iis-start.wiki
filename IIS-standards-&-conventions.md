@@ -37,6 +37,20 @@ Note: built in WordPress functions such as the_title() doesn't need escaping, th
 
 We use [Airbnb´s Javascript styleguide](https://github.com/airbnb/javascript).
 
+Instead of a full (bloated) framework we recommend sticking to the following libraries:
+
+| Name | URL | Type |
+| -----|-----|--------- |
+| lazysizes | https://github.com/aFarkas/lazysizes | Lazy loading |
+| fetch | (native, with polyfill) | HTTP Requests |
+| Keymaster | https://github.com/madrobby/keymaster | Keyboard events |
+| Delegated Events | https://github.com/dgraham/delegated-events | Delegated events |
+| Hyperapp | https://github.com/jorgebucaran/hyperapp | Component library/Virtual DOM (1kb alternative to React) |
+| Core JS | https://github.com/zloirock/core-js | ES6/ES7 features (use with babel) |
+| Siema | https://pawelgrzybek.github.io/siema/ | Slide/Carousel lib |
+| Ladda | https://github.com/hakimel/Ladda | Button spinners |
+| Animate.css | https://github.com/daneden/animate.css | Animations |
+
 ## CSS
 
 - SCSS
