@@ -50,6 +50,7 @@ Instead of a full (bloated) framework we recommend sticking to the following lib
 | Siema | https://pawelgrzybek.github.io/siema/ | Slide/Carousel lib |
 | Ladda | https://github.com/hakimel/Ladda | Button spinners |
 | Animate.css | https://github.com/daneden/animate.css | Animations |
+| Frappe Charts | https://github.com/frappe/charts | Charts |
 
 ## CSS
 
