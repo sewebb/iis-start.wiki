@@ -76,6 +76,13 @@ In general, we try to keep the amount of HTML to a bare minimum and not to put H
     - title, alt
     - role, aria-*
 
+## Accessibility
+
+We believe the internet is for everyone. Therefore we try and make our sites as accessible as possible.
+
+- Follow webbriktlinjer's guidelines for A and AA compliant code: https://webbriktlinjer.se/riktlinjer/?filter=on&guidelineorder=a&freetext-filter=&query-vlwebb-priority%5B%5D=3&query-vlwebb-priority%5B%5D=4&query-vlwebb-priority%5B%5D=5&query-vlwebb-wcag%5B%5D=304&query-vlwebb-wcag%5B%5D=305&query-vlwebb-target%5B%5D=279
+- Start with low hanging fruit and a priority of 1-2-3 in that order.
+
 ### Other good reads  
   - https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/
   - http://codeguide.co/#html
