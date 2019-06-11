@@ -88,7 +88,7 @@ We believe the internet is for everyone. Therefore we try and make our sites as 
 - Start with low hanging fruit and a priority of 1-2-3 in that order.
 - Read up on [WCAG 2.1 guidelines](https://webbriktlinjer.se/riktlinjer/1-utga-fran-wcag-2-1-niva-aa/ "WCAG 2.1")
 - Test the site using a screenreader
-- Test the site by navigating using the keyboard only
+- Try navigating the site using the keyboard only
 - Make sure of the following:
     - Semantics, use the right element for the right thing. Clickable elements must be ```<a>``` or ```<button>```, not ```<div>``` or ```<span>```. In special cases ```role="button"``` may be used.
     - The entire site must be accessible using the keyboard only. Closed panels like drop down menus or modal layers should not be accessible before they're opened. Once they're opened, elements outside should not be accessible until the panel is closed. Return focus to the initially clicked element once the panel is closed. Use focus trap for this behaviour.
