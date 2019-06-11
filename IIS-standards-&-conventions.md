@@ -76,6 +76,10 @@ In general, we try to keep the amount of HTML to a bare minimum and not to put H
     - title, alt
     - role, aria-*
 
+### Other good reads  
+  - https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/
+  - http://codeguide.co/#html
+
 ## Accessibility
 
 We believe the internet is for everyone. Therefore we try and make our sites as accessible as possible.
@@ -85,10 +89,6 @@ We believe the internet is for everyone. Therefore we try and make our sites as 
 - Read up on [WCAG 2.1 guidelines](https://webbriktlinjer.se/riktlinjer/1-utga-fran-wcag-2-1-niva-aa/ "WCAG 2.1")
 - Test the site using a screenreader
 - Navigate the site using the keyboard only
-
-### Other good reads  
-  - https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/
-  - http://codeguide.co/#html
 
 # Other conventions
 
