@@ -85,7 +85,7 @@ In general, we try to keep the amount of HTML to a bare minimum and not to put H
 We believe the internet is for everyone. Therefore we try and make our sites as accessible as possible.
 
 - Follow [webbriktliner's](https://webbriktlinjer.se/riktlinjer/?filter=on&guidelineorder=a&freetext-filter=&query-vlwebb-priority%5B%5D=3&query-vlwebb-priority%5B%5D=4&query-vlwebb-priority%5B%5D=5&query-vlwebb-wcag%5B%5D=304&query-vlwebb-wcag%5B%5D=305&query-vlwebb-target%5B%5D=279 "Webbriktlinjer") guidelines for A and AA compliant code
-- Start with low hanging fruit and a priority of 1-2-3 in that order.
+- Start with low hanging fruit and a priority of 1-2-3 in that order
 - Read up on [WCAG 2.1 guidelines](https://webbriktlinjer.se/riktlinjer/1-utga-fran-wcag-2-1-niva-aa/ "WCAG 2.1")
 - Test the site using a screenreader
 - Try navigating the site using the keyboard only
