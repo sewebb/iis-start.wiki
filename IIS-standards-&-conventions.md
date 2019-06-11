@@ -88,7 +88,15 @@ We believe the internet is for everyone. Therefore we try and make our sites as 
 - Start with low hanging fruit and a priority of 1-2-3 in that order.
 - Read up on [WCAG 2.1 guidelines](https://webbriktlinjer.se/riktlinjer/1-utga-fran-wcag-2-1-niva-aa/ "WCAG 2.1")
 - Test the site using a screenreader
-- Navigate the site using the keyboard only
+- Test the site by navigating using the keyboard only
+- Make sure of the following:
+    - Semantics, use the right element for the right thing. Clickable elements must be <a> or <button>, not <div> or <span>. In special cases role="button" may be used.
+    - The entire site must be accessible using the keyboard only. Closed panels like drop down menus or modal layers should not be accessible before they're opened. Once they're opened, elements outside should not be accessible. Use focus trap for this behaviour.
+    - Use wai-aria attributes to emphasise the role of the element, to describe how an element is supposed to be interacted with, how elements are updated in the background, the status of elements (e.g. open/closed) etc.
+    - Make sure the contrast level between the text and the background is AA compliant. Tool to test this: https://webaim.org/resources/contrastchecker/
+    - Do not use text in images
+    - All images should have an alt-attribute describing the image e.g. "Picture of person holding a smartphone". This does not comply to background images or decorative elements.
+    - Skip to navigation and skip to content navigation must be present
 
 # Other conventions
 
